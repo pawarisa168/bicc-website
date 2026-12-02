@@ -69,7 +69,7 @@ export function SiteFooter() {
       <div className="border-t border-blue-100 bg-white/70 px-4 py-4 text-center text-sm text-slate-500 sm:px-6 lg:px-8">
         ออกแบบและพัฒนาโดย{" "}
         <span className="font-semibold text-slate-700">
-          รัญชนา จิตรมิตร และทีมงาน
+          Pawarisa
         </span>
       </div>
     </footer>
